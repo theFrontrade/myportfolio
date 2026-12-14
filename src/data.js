@@ -15,7 +15,7 @@ export const profile = {
   photo: "/img/samuel-adeniyi.webp",
   education: "B.Tech, Surveying & Geo-Informatics — FUT Minna",
   tagline:
-    "Frontend and mobile engineer with four years of experience building fast, accessible web and mobile products — from federal government platforms to fintech apps — with React, Next.js and TypeScript.",
+    "Frontend and mobile engineer with four years of experience building fast, accessible web and mobile products for businesses of every size, with React, React Native, Next.js and TypeScript.",
 };
 
 export const socials = [
@@ -38,12 +38,12 @@ export const about = [
   {
     title: "What I do",
     body:
-      "I build polished, production-ready products on both web and mobile — iOS & Android apps, government portals, fintech and crypto platforms, admin dashboards and landing pages — taking them from the first screen to launch. I aim to be a strategic partner, not just a pair of hands.",
+      "I build polished, production-ready products on both web and mobile — iOS & Android apps, web platforms, admin dashboards and landing pages for businesses of any size — taking them from the first screen to launch. I aim to be a strategic partner, not just a pair of hands.",
   },
   {
     title: "How I work",
     body:
-      "Over four years I've shipped work for federal ministries, professional institutes, startups and open-source teams, collaborating closely with backend, DevOps and design. Clean code, reusable components, pixel-perfect UI and clear communication are non-negotiable.",
+      "Over four years I've shipped work for teams of every kind and size, collaborating closely with backend, DevOps and design. Clean code, reusable components, pixel-perfect UI and clear communication are non-negotiable.",
   },
 ];
 

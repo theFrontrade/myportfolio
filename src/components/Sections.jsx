@@ -146,7 +146,7 @@ export function Work({ onOpen }) {
     <section className="section work" id="work" aria-labelledby="work-title">
       <div className="container">
         <SectionHead id="work-title" eyebrow="(01) Selected work" title={<>Products I've <em className="serif">helped ship</em></>}>
-          iOS & Android apps, federal government platforms, fintech products and startup builds. Click any project to take a closer look.
+          iOS & Android apps, web platforms, dashboards and landing pages. Click any project to take a closer look.
         </SectionHead>
 
         <div className="featured-list">
@@ -175,7 +175,7 @@ export function Experience() {
     <section className="section experience" id="experience" aria-labelledby="experience-title">
       <div className="container">
         <SectionHead id="experience-title" eyebrow="(02) Experience" title={<>Where I've <em className="serif">made an impact</em></>}>
-          Four years of contract and product work for government, fintech, logistics and travel teams.
+          Four years of contract and product work with teams across many industries.
         </SectionHead>
         <ol className="timeline">
           {experience.map((x, i) => (

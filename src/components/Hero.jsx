@@ -52,17 +52,15 @@ export default function Hero() {
 
           <h1 id="hero-title" className="display">
             <span className="sr-only">{profile.name}, frontend and React Native developer: </span>
-            <Words start={1}>I build web and</Words>
-            <Words start={5}>mobile apps for</Words>
-            <span className="word"><span style={{ "--i": 8 }}><span className="hl">government,</span></span></span>{" "}
-            <span className="word"><span style={{ "--i": 9 }}><span className="hl">fintech</span></span></span>{" "}
-            <Words start={10}>and startups.</Words>
+            <Words start={1}>I build</Words>
+            <span className="word"><span style={{ "--i": 3 }}><span className="hl">web</span></span></span>{" "}
+            <Words start={4}>and</Words>
+            <span className="word"><span style={{ "--i": 5 }}><span className="hl">mobile</span></span></span>{" "}
+            <Words start={6}>apps for businesses of every size.</Words>
           </h1>
 
           <p className="hero-lead intro" style={{ "--i": 10 }}>
-            I'm a frontend and React Native developer in Kaduna, Nigeria. Over the last four years I've shipped the
-            Renewed Hope housing portal, the Tapnob app for iOS and Android, CIPMN's member platforms and more.
-            Right now I'm at Qshelter.
+            I'm a frontend and React Native developer in Kaduna, Nigeria. .
           </p>
 
           <div className="hero-ctas intro" style={{ "--i": 11 }}>

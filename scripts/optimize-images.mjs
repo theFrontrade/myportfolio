@@ -150,7 +150,7 @@ const og = `
   <text x="80" y="290" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="92" fill="#F3F0EA" letter-spacing="-3">Samuel</text>
   <text x="80" y="385" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="92" fill="#F3F0EA" letter-spacing="-3">Adeniyi</text>
   <text x="80" y="460" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#B9A6FF">Frontend &amp; React Native Developer</text>
-  <text x="80" y="540" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" fill="#A09D97">Web &amp; mobile apps · Government · Fintech</text>
+  <text x="80" y="540" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" fill="#A09D97">Web &amp; mobile apps · React · React Native</text>
 </svg>`;
 const portrait = await sharp(pub("images", "thefrontrade.jpg"))
   .resize(400, 400, { fit: "cover" })
