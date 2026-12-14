@@ -19,5 +19,12 @@
     "sharp": "^0.33.5",
     "vite": "^6.0.3"
   },
-  "browserslist": [">0.2%", "not dead", "not op_mini all"]
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not op_mini all"
+  ],
+  "engines": {
+    "node": ">=18.18"
+  }
 }

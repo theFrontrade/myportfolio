@@ -2,10 +2,10 @@
 // structured data and absolute URLs, and writes sitemap.xml + robots.txt.
 import { readFile, writeFile, rm } from "node:fs/promises";
 import path from "node:path";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { profile, socials, projects, stack } from "../src/data.js";
 
-const root = path.resolve(import.meta.dirname, "..");
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const out = (...p) => path.join(root, "build", ...p);
 
 // Netlify sets URL, Vercel sets VERCEL_PROJECT_PRODUCTION_URL. SITE_URL wins.
