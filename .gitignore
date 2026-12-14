@@ -1,3 +1,5 @@
 node_modules
 build
 Presently
+build-ssr
+.DS_Store
