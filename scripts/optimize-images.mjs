@@ -68,6 +68,16 @@ for (const [out, file] of Object.entries(work)) {
     .webp({ quality: 76 })
     .toFile(pub("img", "projects", `${out}.webp`));
 }
+// CIPMN ATP: full-desktop screenshots — crop to the page and hide the Next.js dev badge.
+for (const name of ["cipmn-atp-dashboard", "cipmn-atp-registration", "cipmn-atp-signin", "cipmn-atp-password"]) {
+  const file = src("projects", `${name}.jpg`);
+  const patch = await sharp(file).extract({ left: 22, top: 770, width: 70, height: 60 }).toBuffer();
+  const cleaned = await sharp(file).composite([{ input: patch, left: 22, top: 846 }]).toBuffer();
+  await sharp(cleaned)
+    .extract({ left: 11, top: 89, width: 1578, height: 829 })
+    .webp({ quality: 78 })
+    .toFile(pub("img", "projects", `${name}.webp`));
+}
 const phones = ["tapnob-m-home-dark", "tapnob-m-home", "tapnob-m-kyc", "tapnob-m-settings"];
 for (const name of phones) {
   await sharp(src("projects", `${name}.jpeg`)).webp({ quality: 80 }).toFile(pub("img", "projects", `${name}.webp`));
@@ -139,8 +149,8 @@ const og = `
   <text x="80" y="150" font-family="Menlo, monospace" font-size="24" fill="#FF6B3D" letter-spacing="4">THEFRONTRADE · PORTFOLIO</text>
   <text x="80" y="290" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="92" fill="#F3F0EA" letter-spacing="-3">Samuel</text>
   <text x="80" y="385" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="92" fill="#F3F0EA" letter-spacing="-3">Adeniyi</text>
-  <text x="80" y="460" font-family="Georgia, serif" font-style="italic" font-size="40" fill="#B9A6FF">Frontend &amp; Mobile Engineer</text>
-  <text x="80" y="540" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" fill="#A09D97">Web &amp; mobile apps · React · Next.js · TypeScript</text>
+  <text x="80" y="460" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#B9A6FF">Frontend &amp; React Native Developer</text>
+  <text x="80" y="540" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" fill="#A09D97">Web &amp; mobile apps · Government · Fintech</text>
 </svg>`;
 const portrait = await sharp(pub("images", "thefrontrade.jpg"))
   .resize(400, 400, { fit: "cover" })

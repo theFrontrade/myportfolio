@@ -6,7 +6,7 @@ export const SITE_URL = (import.meta.env?.VITE_SITE_URL || "").replace(/\/$/, ""
 export const profile = {
   name: "Samuel Adeniyi",
   handle: "theFrontrade",
-  role: "Frontend & Mobile Engineer",
+  role: "Frontend & React Native Developer",
   location: "Kaduna, Nigeria · working worldwide",
   email: "sadeniyi016@gmail.com",
   phone: "+2348175547226",
@@ -23,8 +23,6 @@ export const socials = [
   { id: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/thefrontrade" },
   { id: "twitter", label: "X / Twitter", href: "https://twitter.com/thefrontrade" },
 ];
-
-export const roles = ["web apps", "mobile apps", "fintech products", "dashboards", "landing pages"];
 
 export const stack = [
   "React", "Next.js", "TypeScript", "JavaScript", "React Native", "iOS & Android apps", "Push notifications", "Biometric auth", "Tailwind CSS", "Redux",
@@ -123,7 +121,7 @@ export const projects = [
     year: "Nov 2025 – Jun 2026",
     desc:
       "Digital services for the Chartered Institute of Project Managers of Nigeria. I redesigned the admin and member dashboards, added leave requests, recruitment and lead tracking, and built the Accredited Training Provider and corporate-member platforms end to end — onboarding, invoices, messaging, learning schedules and attendance.",
-    images: ["cipmn-admin", "cipmn-member", "cipmn-member-calendar"].map(img),
+    images: ["cipmn-atp-dashboard", "cipmn-admin", "cipmn-atp-registration", "cipmn-member", "cipmn-atp-signin", "cipmn-member-calendar", "cipmn-atp-password"].map(img),
     link: "https://app.cipmn.gov.ng/sign-in",
     links: [
       { label: "ATP portal", href: "https://atp.cipmn.gov.ng/" },

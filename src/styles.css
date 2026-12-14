@@ -345,6 +345,7 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
   font-variation-settings: "opsz" 96;
 }
 .display .serif { font-size: 1.08em; letter-spacing: -0.02em; padding-right: 0.05em; }
+.hero .display { font-size: clamp(2.4rem, 4.9vw, 4.7rem); line-height: 1.02; }
 .word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
 
 .hero-lead {
@@ -409,6 +410,53 @@ html:not(.is-ready) .rotator > span:first-child { transform: none; opacity: 1; }
   44% { transform: translate(420px, 470px); }
   70% { transform: translate(200px, 250px); }
 }
+
+/* Hero — real work */
+.hero-hello { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 28px; line-height: 1.25; }
+.hero-hello img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid var(--line-strong); }
+.hero-hello strong { display: block; font-size: 0.98rem; }
+.hero-hello span span { color: var(--muted); font-size: 0.88rem; }
+.hl { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--accent) 38%, transparent) 62%, color-mix(in srgb, var(--accent) 38%, transparent) 92%, transparent 92%); padding-inline: 0.04em; }
+
+.shipped { margin-top: 44px; }
+.shipped .mono { color: var(--muted); margin-bottom: 12px; font-size: 0.72rem; }
+.shipped ul { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.shipped li { font-weight: 600; font-size: 0.98rem; color: var(--text); opacity: 0.8; display: inline-flex; align-items: center; gap: 22px; }
+.shipped li + li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); margin-left: -13px; margin-right: -9px; }
+
+.hero-visual { position: relative; aspect-ratio: 1 / 0.92; }
+.shot { position: absolute; margin: 0; transition: transform 0.9s var(--ease-out); }
+.shot img { display: block; width: 100%; height: auto; }
+.shot-browser {
+  top: 4%; right: 0; width: 92%;
+  border-radius: 16px; overflow: hidden;
+  background: var(--surface); border: 1px solid var(--line-strong);
+  box-shadow: var(--shadow);
+  transform: translate(calc(var(--mx, 0) * -14px), calc(var(--my, 0) * -14px));
+}
+.shot-browser .browser-bar { position: relative; height: 30px; }
+.shot-browser .browser-bar b { margin-left: 14px; font: 500 0.7rem var(--font-mono); color: var(--muted); padding: 3px 12px; border-radius: 999px; background: var(--bg-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.shot-browser img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.shot-phone {
+  left: 0; bottom: 0; width: 34%;
+  padding: 7px; border-radius: 30px;
+  background: #0d0f14; border: 1px solid var(--line-strong);
+  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.6);
+  transform: translate(calc(var(--mx, 0) * -30px), calc(var(--my, 0) * -30px)) rotate(-4deg);
+}
+.shot-phone img { border-radius: 24px; }
+.shot-tag {
+  position: absolute; display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 12px; border-radius: 999px;
+  background: var(--text); color: var(--bg);
+  font-size: 0.8rem; font-weight: 600; white-space: nowrap;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+.shot-tag .mono { font-size: 0.66rem; color: var(--accent); }
+.shot-browser .shot-tag { right: 16px; bottom: 16px; }
+.shot-phone .shot-tag { left: 50%; bottom: -14px; translate: -50% 0; rotate: 4deg; }
+.shot-loc { position: absolute; right: 4%; bottom: 6%; display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 0.85rem; }
+.shot-loc svg { color: var(--accent); }
 
 /* Marquee */
 .marquee {
@@ -771,7 +819,10 @@ html:not(.is-ready) .rotator > span:first-child { transform: none; opacity: 1; }
 
 @media (max-width: 880px) {
   .hero-grid { grid-template-columns: 1fr; }
-  .hero-visual { max-width: 460px; margin: 12px auto 0; width: 100%; }
+  .hero-visual { max-width: 520px; margin: 32px auto 0; width: 100%; }
+  .shot-browser .shot-tag { top: 42px; bottom: auto; right: 12px; }
+  .shot-browser .shot-tag .mono { display: none; }
+  .shot-phone .shot-tag { left: 6px; translate: 0 0; }
   .br-lg { display: none; }
   .project-featured,
   .project-featured:nth-child(even) { grid-template-columns: 1fr; }
